@@ -1,0 +1,10 @@
+<div *ngIf="cursoElegido; else noExiste">
+  <h2>Detalle: {{ cursoElegido.titulo }}</h2>
+  <p><strong>Descripción:</strong> {{ cursoElegido.descripcion }}</p>
+  <button routerLink="/courses">Volver a la lista</button>
+</div>
+
+<ng-template #noExiste>
+  <p>El curso no existe.</p>
+  <button routerLink="/courses">Volver a la lista</button>
+</ng-template>

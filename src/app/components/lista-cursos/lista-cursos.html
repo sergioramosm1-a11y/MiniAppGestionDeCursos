@@ -1,0 +1,8 @@
+<h2>Catálogo de Cursos</h2>
+
+<div *ngFor="let c of misCursos">
+  <app-tarjeta-curso 
+    [curso]="c" 
+    (verDetalle)="irAlDetalle($event)">
+  </app-tarjeta-curso>
+</div>
